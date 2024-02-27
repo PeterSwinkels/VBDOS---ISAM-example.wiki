@@ -1,0 +1,1 @@
+This is a really crude example of how to use ISAM in VBDOS. Might work in qbx/pds 7.1 too. VBDOS comes with a far more complete example on how to use ISAM, however this program should be easier to understand at a glance. Be sure to run proisamd.exe which is included with VBDOS before trying this code.
